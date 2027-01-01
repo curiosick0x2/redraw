@@ -5,6 +5,7 @@
 *.user
 *.suo
 *.exe
+!/dist/Redraw.exe
 *.pdb
 *.dll
 *.zip

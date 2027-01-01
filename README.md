@@ -2,6 +2,14 @@
 
 Redraw is a Windows desktop app that converts a handwriting photo into mouse strokes. It fits the handwriting into a rectangle you choose on a drawing canvas, then lifts the mouse button between strokes.
 
+## Download for Windows
+
+**[Download Redraw.exe (v1.2.0)](https://github.com/curiosick0x2/redraw/releases/download/v1.2.0/Redraw.exe)** · [Release notes](https://github.com/curiosick0x2/redraw/releases/tag/v1.2.0)
+
+Run the standalone executable on Windows with .NET Framework 4.x. No installer is required. The executable is unsigned. The same file is included in [dist/Redraw.exe](dist/Redraw.exe).
+
+To check your download, run `Get-FileHash .\Redraw.exe -Algorithm SHA256` in PowerShell and compare the result with the SHA-256 value in the release notes.
+
 ## Build and test
 
 Use PowerShell on Windows with the .NET Framework 4.x C# compiler and Windows Forms available. Run these commands from the repository root.
