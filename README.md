@@ -2,6 +2,10 @@
 
 Redraw is a Windows desktop app that converts a handwriting photo into mouse strokes. It fits the handwriting into a rectangle you choose on a drawing canvas, then lifts the mouse button between strokes.
 
+![Redraw tracing 27 handwritten strokes in Microsoft Paint](docs/redraw-demo.gif)
+
+*This demo shows Redraw under its earlier name, TracePen.*
+
 ## Download for Windows
 
 **[Download Redraw.exe (v1.2.0)](https://github.com/curiosick0x2/redraw/releases/download/v1.2.0/Redraw.exe)** · [Release notes](https://github.com/curiosick0x2/redraw/releases/tag/v1.2.0)
